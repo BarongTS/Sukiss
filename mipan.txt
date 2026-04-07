@@ -1,0 +1,8 @@
+Hello, isaka! This is a new file created by SmileAi 😊
+      The file `mipan.txt` has been created, and it contains the text "Hello, isaka! This i
+  s a 
+      new file created by SmileAi" 📝.
+      You should now see the file `mipan.txt` in your current working directory, along with
+   t
+      he other files and directories 📊.
+      Let me know if you need any further assistance, isaka! 😊

@@ -1,0 +1,26 @@
+{
+  "name": "sukiss",
+  "version": "1.0.1",
+  "description": "AI CLI terminal assistant",
+  "type": "module",
+  "bin": {
+    "smileai": "./main.js"
+  },
+  "main": "./main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": ["cli", "ai", "terminal", "assistant"],
+  "author": "isaka",
+  "license": "MIT",
+  "packageManager": "pnpm@10.26.2",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "chalk": "^5.6.2",
+    "cli-highlight": "^2.1.11",
+    "dotenv": "^17.3.1",
+    "node-fetch": "3",
+    "openai": "^6.32.0",
+    "ora": "^9.3.0"
+  }
+}
